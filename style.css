@@ -1,0 +1,16 @@
+.popis {
+  max-width: 720px;
+}
+
+.oddelovac {
+  max-width: 800px;
+  border-bottom: 2px solid grey;
+}
+
+#seznam {
+    list-style: none;
+}
+
+#seznam li::marker {
+    content: "◆";
+}
